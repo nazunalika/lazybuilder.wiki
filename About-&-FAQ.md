@@ -66,3 +66,9 @@ When I built this, the aim was to make things as relatively simple as possible. 
 ## You have/had koji listed in your README before, what happened?
 
 Early on in the development, I wanted to be able to interface with a bunch of stuff to give the user the option. But half way in, I realized, what's the point, really? If builds go through this just fine, this is bypassing koji to begin with. No reason to interface with it. There are also other ansible related things out there that do this already, so it's no longer an ideal thing to include.
+
+## How does this compare with other build systems?
+
+Other build systems are likely to be better than this overall, most of the time.
+
+This is more of a personal project but also a way to allow our supporters an easy way to get in and understand how things should work when it comes to building an EL distribution.
