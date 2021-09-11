@@ -65,7 +65,7 @@ When I built this, the aim was to make things as relatively simple as possible. 
 
 ## You have/had koji listed in your README before, what happened?
 
-Early on in the development, I wanted to be able to interface with a bunch of stuff to give the user the option. But half way in, I realized, what's the point, really? If builds go through this just fine, this is bypassing koji to begin with. No reason to interface with it. There are also other ansible related things out there that do this already, so it's no longer an ideal thing to include.
+Early on in the development, I wanted to be able to interface with a bunch of stuff to give the user the option. But half way in, I realized, what's the point, really? If builds go through this just fine, this is bypassing koji to begin with. No reason to interface with it. There are also other ansible related things out there that do this already, so it's no longer an ideal thing to include. If someone has koji and wants to interface with it, there are some decent options out there.
 
 ## How does this compare with other build systems?
 
