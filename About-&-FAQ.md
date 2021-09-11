@@ -59,6 +59,10 @@ Some of the above is also there (albeit partly). For the things that aren't ther
 
 ## What's difference between building modules with this and MBS ([module build service](https://pagure.io/fm-orchestrator))?
 
-The difference between this and MBS is that MBS requires a bunch of other magic to work and run. MBS is typically coupled with Koji and a message bus system to make things just sort of work. Don't get me wrong, it works when you got it all setup right. But at the end of the day, it's a complicated mess that didn't need to be one. So to summarize, I wanted it to be simple.
+The difference between this and MBS is that MBS requires a bunch of other magic to work and run. MBS is typically coupled with Koji and a message bus system to make things just sort of work. Don't get me wrong, it works when you got it all setup right. But at the end of the day, it's a complicated mess that didn't need to be one. So to summarize, I wanted this to be *simple*.
 
 When I built this, the aim was to make things as relatively simple as possible. I wanted a user to be able to build local modules and have them come out in a similar manner to how MBS and Koji would build them. I wanted the hashes and dist tags to be produced in a similar way that when the repo was created, it would just work and appear as if it was built with an MBS-like system. The amazing thing is that it works. It's far from perfect, but it gets the job done.
+
+## You have/had koji listed in your README before, what happened?
+
+Early on in the development, I wanted to be able to interface with a bunch of stuff to give the user the option. But half way in, I realized, what's the point, really? If builds go through this just fine, this is bypassing koji to begin with. No reason to interface with it. There are also other ansible related things out there that do this already, so it's no longer an ideal thing to include.
