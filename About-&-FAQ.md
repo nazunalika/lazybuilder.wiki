@@ -13,7 +13,7 @@ lazybuilder is a set of ansible playbooks and pre-built roles that aid in the bu
 
 One of the question questions I've received in the Rocky Linux mattermost - Why lazybuilder? Why would you name it that? Why would you make this? What's the point, exactly?
 
-Those are all very good questions. Let's start with the name, though. Lazybuilder, while being a silly name, was originally just a codename. I typically give stuff codenames at the beginning with the idea that I'll eventually name it something better. But like a lot of things, the temporary names end up being permanent because it just "sticks" and it feels right. As for the reason why I'd make this, originally it was meant to help bootstrap another architecture, but eventually it turned out to be something bigger over time, so I decided it'd be neat to see if I build something close to a build system this way. Not a great one mind you, but at least it would be a fun exercise.
+Those are all very good questions. Let's start with the name, though. Lazybuilder, while being a silly name, was originally just a codename. I typically give stuff codenames at the beginning with the idea that I'll eventually name it something better. But like a lot of things, the temporary names end up being permanent because it just "sticks" and it feels right. As for the reason why I'd make this, originally it was meant to help bootstrap another architecture, but eventually it turned out to be something bigger over time, so I decided it'd be neat to see if I could build something close to a build system this way. Not a great one mind you, but at least it would be a fun exercise.
 
 <details><summary>The longer explanation...</summary>
 <p>
