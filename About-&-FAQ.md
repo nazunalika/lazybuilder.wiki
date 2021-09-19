@@ -5,13 +5,13 @@ lazybuilder is a set of ansible playbooks and pre-built roles that aid in the bu
 * Local building system for a user that wishes to build against an EL (or potentially other rpm based systems)
 * Local building system for a user that wishes to build local modules (modularity/appstream) and don't want to use copr or setup MBS/Koji/pungi themselves
 * Bootstrapping system for a user or group of users that wish to learn how or to potentially build their own EL clone
-* A full fledged build system using Ansible Tower/AWX, jenkins, another CI/CD pipeline system, or a combination of tools
+* A full fledged build system using Ansible Tower/AWX, jenkins, another CI/CD pipeline system (eg, zuul), or a combination of tools
 
 "Just because you can, doesn't mean you should" - Well, I did it anyway.
 
 ## Why lazybuilder? Why is it named lazybuilder?
 
-One of the question questions I've received in the Rocky Linux mattermost - Why lazybuilder? Why would you name it that? Why would you make this? What's point, exactly?
+One of the question questions I've received in the Rocky Linux mattermost - Why lazybuilder? Why would you name it that? Why would you make this? What's the point, exactly?
 
 Those are all very good questions. Let's start with the name, though. Lazybuilder, while being a silly name, was originally just a codename. I typically give stuff codenames at the beginning with the idea that I'll eventually name it something better. But like a lot of things, the temporary names end up being permanent because it just "sticks" and it feels right. As for the reason why I'd make this, originally it was meant to help bootstrap another architecture, but eventually it turned out to be something bigger over time, so I decided it'd be neat to see if I build something close to a build system this way. Not a great one mind you, but at least it would be a fun exercise.
 
