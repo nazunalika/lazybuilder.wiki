@@ -61,7 +61,7 @@ Some of the above is also there (albeit partly). For the things that aren't ther
 
 The difference between this and MBS is that MBS requires a bunch of other magic to work and run. MBS is typically coupled with Koji and a message bus system to make things just sort of work. Don't get me wrong, it works when you got it all setup right. But at the end of the day, it's a complicated mess that didn't need to be one. So to summarize, I wanted this to be *simple*.
 
-When I built this, the aim was to make things as relatively simple as possible. I wanted a user to be able to build local modules and have them come out in a similar manner to how MBS and Koji would build them. I wanted the hashes and dist tags to be produced in a similar way that when the repo was created, it would just work and appear as if it was built with an MBS-like system. The amazing thing is that it works. It's far from perfect, but it gets the job done.
+When I built this, the aim was to make things as relatively simple as possible. I wanted a user to be able to build local modules and have them come out in a similar manner to how MBS and Koji would build them. I wanted the hashes and dist tags to be produced in a similar way that when the repo was created, it would just work and appear as if it was built with an MBS-like system. The amazing thing is that it works. It's far from perfect and is missing some things, but it gets the job done.
 
 ## You have/had koji listed in your README before, what happened?
 
